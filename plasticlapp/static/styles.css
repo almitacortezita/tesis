@@ -1,0 +1,7 @@
+script, head, header {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: -moz-linear-gradient(150deg, #298C1C, #83E477);
+    background-color: #298C1C;
+}

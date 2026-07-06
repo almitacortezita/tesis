@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar contraseña</title>
+    <link rel="stylesheet" href="../static/contrasena.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/front-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+    <div class="cotainer">
+        <h1>Recuperar contraseña</h1>
+        {% width messages = get_flashed_messages(category_filter=['succes','error']) %}
+            {% if messages %}
+              <div class="flash-message">
+                {{ messages[0] }}
+              </div>     
+            {% endif %}
+        {% endwith %}
+        <form action="{{ url_for('recuperar') }}" method="POST">
+            <label for="email">Ingresa tu Correo electronico:</label>
+            <div class="form-group">
+                <i class="fas fa-envelope icon"></i>
+                <input type="email" name="email" id="email" placeholder="Correo electronico" required>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>    
+    </div>
+    
+</body>
+</html>
